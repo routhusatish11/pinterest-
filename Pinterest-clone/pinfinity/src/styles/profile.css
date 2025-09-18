@@ -1,0 +1,230 @@
+/* src/styles/profile.css */
+
+.profile-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  background-color: red;
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px auto;
+}
+
+.profile-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color, #333);
+}
+
+/* Layout for Pins (left) and Saves (right) */
+.profile-sections {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1100px;
+  gap: 30px;
+}
+
+.pins-section,
+.saved-section {
+  flex: 1;
+  min-width: 45%;
+}
+
+.pins-section h3,
+.saved-section h3 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: var(--text-color, #333);
+}
+
+.pins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.saved-pin-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.unsave-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff4d4d;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.unsave-btn:hover {
+  background-color: #e60000;
+}
+
+/* Dark mode text support */
+body.dark .profile-name,
+body.dark .pins-section h3,
+body.dark .saved-section h3 {
+  color: #f5f5f5;
+}
+
+/* Responsive stacking */
+@media (max-width: 900px) {
+  .profile-sections {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pins-section,
+  .saved-section {
+    width: 100%;
+  }
+}
+/* src/styles/profile.css */
+
+.profile-container {
+  padding: 30px;
+  min-height: 100vh;
+  background: var(--background-color, #f9f9f9);
+  color: var(--text-color, #333);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #e63946; /* Red circle */
+  color: #fff;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.profile-name {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.profile-sections {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+  gap: 40px;
+}
+
+.pins-section,
+.saved-section {
+  flex: 1;
+  background: var(--card-bg, #fff);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.pins-section:hover,
+.saved-section:hover {
+  transform: translateY(-3px);
+}
+
+.pins-section h3,
+.saved-section h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 8px;
+  text-align: center;
+}
+
+.pins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.saved-pin-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: var(--saved-bg, #fdfdfd);
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.saved-pin-wrapper:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.unsave-btn {
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.unsave-btn:hover {
+  background: #c62828;
+  transform: scale(1.05);
+}
+
+.unsave-btn:active {
+  transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .profile-sections {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .pins-section,
+  .saved-section {
+    width: 100%;
+  }
+}

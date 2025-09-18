@@ -1,0 +1,109 @@
+.landing-container {
+  background: black;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.neon-text {
+  color: #f90404;
+  text-shadow: 0 0 5px #470101, 0 0 10px #030001, 0 0 20px #ff0033;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  max-width: 700px;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.join-btn {
+  background: transparent;
+  border: 2px solid #ff0033;
+  color: #ff0033;
+  padding: 0.8rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.join-btn:hover {
+  background: #ff0033;
+  color: black;
+  box-shadow: 0 0 20px #ff0033;
+}
+
+/* Features Section */
+.features {
+  padding: 4rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  text-align: center;
+}
+
+.feature-card {
+  border: 2px solid #ff0033;
+  padding: 2rem;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #ff0033;
+}
+
+.feature-card h2 {
+  color: #ff0033;
+  margin-bottom: 1rem;
+}
+
+/* About Section */
+.about {
+  padding: 5rem 2rem;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about h2 {
+  margin-bottom: 1rem;
+  color: #ff0033;
+  text-shadow: 0 0 10px #740017;
+}
+
+.about p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 2px solid #ff0033;
+  margin-top: 4rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}

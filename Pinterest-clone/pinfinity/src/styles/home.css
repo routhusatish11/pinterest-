@@ -1,0 +1,62 @@
+.home-container {
+  column-count: 4;
+  column-gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: #fafafa;
+  min-height: 100vh;
+}
+
+.image-card {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.image-card img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.image-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive layout */
+@media screen and (max-width: 1200px) {
+  .home-container {
+    column-count: 3;
+    column-gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .home-container {
+    column-count: 2;
+    column-gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .home-container {
+    column-count: 1;
+    column-gap: 0;
+  }
+}
+.home-container {
+  column-count: 4;
+  column-gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--bg-color);
+}
+
+.image-card {
+  background-color: var(--card-bg);
+  box-shadow: 0 2px 8px var(--card-shadow);
+}

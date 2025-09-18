@@ -1,0 +1,103 @@
+/* src/styles/topbar.css */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #fff; /* Light mode background */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* App name and subcaption */
+.app-name {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff4d4d; /* Red color for Pinfinity */
+  cursor: pointer;
+}
+
+.app-subcaption {
+  font-size: 14px;
+  font-family: 'Georgia', serif;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* Icon container */
+.topbar-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Equal spacing between icons */
+}
+
+.topbar-icons svg,
+.topbar-icons span {
+  cursor: pointer;
+  color: #333; /* Light mode icon color */
+  transition: color 0.3s;
+}
+
+/* Logout button */
+.logout-btn {
+  background-color: #ff5555;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #ff3333;
+}
+
+/* Dark mode styles */
+html.dark-mode .topbar {
+  background-color: #1e1e1e;
+}
+
+html.dark-mode .app-name {
+  color: #ff4d4d;
+}
+
+html.dark-mode .app-subcaption {
+  color: #ccc;
+}
+
+html.dark-mode .topbar-icons svg,
+html.dark-mode .topbar-icons span {
+  color: #fff;
+}
+
+html.dark-mode .logout-btn {
+  background-color: #ff8888;
+}
+
+html.dark-mode .logout-btn:hover {
+  background-color: #ff6666;
+}
+.logout-icon {
+  cursor: pointer;
+  color: #ff5555;
+  transition: transform 0.2s ease;
+}
+
+.logout-icon:hover {
+  transform: scale(1.1);
+}
+.topbar-icons > * {
+  margin: 0 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.topbar-icons > *:hover {
+  transform: scale(1.2); /* slightly enlarge on hover */
+}

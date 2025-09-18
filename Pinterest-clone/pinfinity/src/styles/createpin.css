@@ -1,0 +1,109 @@
+.create-pin-container {
+  max-width: 520px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.create-pin-container:hover {
+  transform: translateY(-2px);
+}
+
+.create-pin-container h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #222;
+}
+
+.upload-box {
+  margin-bottom: 20px;
+  position: relative;
+  border: 2px dashed #e60023;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+  background-color: #fef0f2;
+  border-color: #c5001d;
+}
+
+.upload-box input[type="file"] {
+  display: block;
+  margin: 0 auto 12px;
+  cursor: pointer;
+}
+
+.preview-img {
+  max-width: 100%;
+  max-height: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+  margin-top: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.preview-img:hover {
+  transform: scale(1.02);
+}
+
+textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  min-height: 90px;
+  margin-bottom: 25px;
+  transition: border 0.3s ease;
+}
+
+textarea:focus {
+  border-color: #e60023;
+  outline: none;
+}
+
+button {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #e60023;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #c5001d;
+}
+
+button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+.create-container {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.create-container input,
+.create-container textarea {
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+}
+
+.create-container button {
+  background-color: var(--button-bg);
+  color: var(--button-color);
+}

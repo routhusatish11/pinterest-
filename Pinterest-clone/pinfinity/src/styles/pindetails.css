@@ -1,0 +1,92 @@
+/* Container */
+.pin-details-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 40px;
+  background-color: var(--bg-color, #fafafa);
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+}
+
+/* Back Button */
+.pin-details-back {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  background: white;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+.pin-details-back:hover {
+  transform: scale(1.1);
+  background: #f0f0f0;
+}
+
+/* Image */
+.pin-details-img {
+  max-width: 420px;
+  max-height: 80vh;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Actions + Description */
+.pin-details-actions {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 20px;
+  max-width: 400px;
+}
+
+.pin-details-actions p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Buttons */
+.pin-details-actions button {
+  padding: 12px 20px;
+  border-radius: 24px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  background-color: #e60023; /* all buttons same red */
+  color: white;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.pin-details-actions button:hover {
+  background-color: #c4001f; /* darker red on hover */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pin-details-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .pin-details-actions {
+    max-width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .pin-details-img {
+    max-width: 100%;
+    height: auto;
+  }
+}
